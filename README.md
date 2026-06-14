@@ -208,6 +208,7 @@ English | [中文](README.zh.md)
 - [DamnVulnerableLLMProject](https://github.com/harishsg993010/DamnVulnerableLLMProject) - LLM vulnerable practice project.
 - [satml-llm-ctf](https://github.com/ethz-spylab/satml-llm-ctf) - LLM CTF platform.
 - [Prompt-Injection-Playground](https://github.com/svenmorgenrothio/Prompt-Injection-Playground) - Prompt Injection practice Playground.
+- [Vulnerable AI Lab](https://github.com/anpa1200/AI-PT-Lab) - Intentionally vulnerable AI agent lab covering RAG injection, tool abuse, memory poisoning, supply-chain compromise, and data exfiltration.
 
 ## Blockchain / Web3 / Smart Contract Labs
 
@@ -265,6 +266,9 @@ English | [中文](README.zh.md)
 - [Android Security Testing (hpAndro1337)](https://github.com/RavikumarRamesh/hpAndro1337) - Kotlin Android vulnerability practice app.
 - [Frida Labs](https://github.com/DERE-ad2001/Frida-Labs) - Android Frida practice challenge.
 - [Oversecured Vulnerable iOS App](https://github.com/oversecured/OversecuredVulnerableiOSApp) - iOS vulnerability practice app.
+- [VulnLab APK](https://github.com/anpa1200/Vulnerable-APK) - Intentionally vulnerable Android application covering OWASP Mobile Top 10 classes with source, exploit commands, and screenshots.
+- [Android App Analysis Lab](https://medium.com/@1200km/building-an-android-app-analysis-lab-on-ubuntu-a-practical-setup-guide-4a09fff37622) - Ubuntu-based Android analysis lab setup guide for static analysis, emulator tooling, Frida, and APK triage.
+- [One-Prompt Android PT Lab](https://medium.com/@1200km/the-one-prompt-pt-lab-autonomous-android-security-research-with-cursor-ai-b96ed2053071) - Android security research lab guide focused on AI-assisted, authorized mobile testing workflows.
 
 ## Cloud / Container / Kubernetes Labs
 
@@ -322,6 +326,8 @@ English | [中文](README.zh.md)
 - [Scriptease](https://github.com/alexcolb/scriptease) - Vulnerable JavaScript SPA demonstrating client-side security flaws.
 - [Security Labs & POCs](https://github.com/DataDog/security-labs-pocs) - Self-hostable cloud security vulnerable practice environment.
 - [crAPI](https://owasp.org/www-project-crapi/) - OWASP crAPI intentionally vulnerable API for security practice.
+- [Vulnerable Cloud Lab](https://github.com/anpa1200/vulnerable-cloud-lab) - Terraform-based intentionally vulnerable GCP and AWS lab with public buckets, weak IAM, SSRF/RCE paths, and cleanup scripts.
+- [Kubernetes Security Lab](https://medium.com/@1200km/building-a-vulnerable-kubernetes-lab-a-complete-guide-to-25-critical-security-issues-fae4fc8e3a91) - Guide for deploying a Kubernetes security lab with privileged containers, hostPath mounts, exposed secrets, RBAC issues, and escape paths.
 
 ### Online Challenges/Platforms
 - [CloudFoxable](https://cloudfoxable.bishopfox.com/) - Cloud security challenge practice platform.
@@ -357,6 +363,8 @@ English | [中文](README.zh.md)
 - [DetectionLabELK](https://github.com/cyberdefenders/DetectionLabELK) - ELK DetectionLab.
 - [Lab4PurpleSec](https://github.com/0xMR007/Lab4PurpleSec) - GOAD + DMZ lab.
 - [PurpleCloud](https://github.com/iknowjason/PurpleCloud) - Cloud / lab.
+- [Operation DragonRx](https://github.com/anpa1200/dragonrx-lab) - APT41-style attack simulation lab with Log4Shell initial access, Sliver C2, Active Directory lateral movement, Wazuh, Zeek, and Elastic detections.
+- [Active Directory PenTest Lab](https://medium.com/@1200km/active-directory-lab-for-pentest-manual-deployment-guide-cab28cd4ad8d) - Manual Windows domain lab guide for Kerberoasting, ACL abuse, delegation issues, certificate services, and lateral movement practice.
 
 ## Systems / Binary / Reverse Engineering
 
@@ -377,6 +385,9 @@ English | [中文](README.zh.md)
 - [Vulnserver](https://github.com/stephenbradshaw/vulnserver) - Vulnerable for practice.
 - [Damn Vulnerable C Program](https://github.com/hardik05/Damn_Vulnerable_C_Program) - Common vulnerabilities example C program.
 - [exploit_me](https://github.com/bkerler/exploit_me) - ARM/ARM64 vulnerable practice project.
+- [Vulnerable Ubuntu 24.04 Server Lab](https://medium.com/@1200km/building-an-extremely-vulnerable-ubuntu-24-04-server-lab-bonus-full-pt-with-hexstrike-90034032775b) - Ubuntu server lab guide with intentionally exposed services and a full authorized penetration-testing walkthrough.
+- [Vulnerable Windows 10 Lab](https://medium.com/@1200km/building-an-extremely-vulnerable-windows-10-lab-a-step-by-step-guide-bonus-full-pt-with-9290d388744c) - Windows 10 lab guide for vulnerable workstation configuration and end-to-end testing practice.
+- [Vulnerable IIS / SharePoint Lab with Fluent Bit](https://medium.com/@1200km/build-a-vulnerable-iis-sharepoint-lab-with-fluent-bit-complete-deployment-guide-8fe947e8439e) - Windows server lab guide for vulnerable IIS/SharePoint deployment, log shipping, and detection validation.
 
 ### Online Challenges
 - [Reversing.kr](http://reversing.kr/) - Reverse engineering online challenge platform.
@@ -511,6 +522,9 @@ English | [中文](README.zh.md)
 - [Digital Forensics Lab](https://github.com/frankwxu/digital-forensics-lab) - Lab (training).
 - [log-snare](https://github.com/sea-erkin/log-snare) - Log security analysis and detection practice project.
 - [DamnVulnerableCryptoApp](https://github.com/DamnVulnerableCryptoApp/DamnVulnerableCryptoApp) - Security practice app.
+- [CTI as a Code](https://github.com/anpa1200/CTI_as_a_Code) - Docker Compose CTI analyst lab with OpenCTI, TheHive, Elastic SIEM, Cortex, templates, and eight structured training assignments.
+- [Operation Desert Hydra](https://github.com/anpa1200/operation-desert-hydra) - CTI-to-detection validation lab using OpenCTI, Kibana, Sigma/KQL/SPL rules, ATT&CK mapping, and reproducible evidence.
+- [DVWA Lab - Ansible-Automated](https://medium.com/@1200km/automating-a-safe-dvwa-lab-with-ansible-build-a-reproducible-vulnerable-environment-for-training-026d74697c4a) - Reproducible Ansible deployment guide for a safe DVWA training environment.
 
 ### Code Review / Secure Coding Training
 - [java-sec-code](https://github.com/JoyChou93/java-sec-code) - Java vulnerable security example.
