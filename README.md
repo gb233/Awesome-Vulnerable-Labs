@@ -176,6 +176,8 @@ English | [中文](README.zh.md)
 ### Online Labs / Course Platforms
 - [APIsec University](https://www.apisecuniversity.com/) - API security training course resources.
 - [Application Security OWASP Top 10 API](https://application.security/free/owasp-top-10-API) - OWASP API Top 10 training course.
+- [RansomLeak Application Security Training](https://ransomleak.com/catalogue/application-security/) - Interactive hands-on labs for web application security.
+- [RansomLeak API Security Training](https://ransomleak.com/catalogue/api-security/) - Interactive hands-on labs for API security vulnerabilities.
 - [Escape GraphQL Security Academy](https://escape.tech/academy/) - GraphQL vulnerable learning platform.
 - [PortSwigger API Testing Path](https://portswigger.net/web-security/learning-paths/api-testing) - Web Security Academy API learning.
 - [PortSwigger GraphQL Labs](https://portswigger.net/web-security/learning-paths/graphql-api-vulnerabilities) - GraphQL vulnerable.
