@@ -600,6 +600,7 @@ English | [中文](README.zh.md)
 - [Awesome Damn Vulnerable Applications](https://github.com/yogikortisa/awesome-damn-vulnerable-applications) - DVA.
 - [Awesome AI Security](https://github.com/ottosulin/awesome-ai-security) - AI security resources index.
 - [Awesome LLMSecOps](https://github.com/wearetyomsmnv/Awesome-LLMSecOps) - LLM security platform.
+- [HostDeFi](https://hostdefi.com) — free token-safety scanner grading tokens A+–F from on-chain checks (mint/freeze authority, liquidity, holder concentration) across Solana + 7 EVM chains. Keyless REST API, hosted MCP, x402 endpoints.
 
 
 ## Inclusion Criteria
